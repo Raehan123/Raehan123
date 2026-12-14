@@ -26,17 +26,17 @@
     <g transform="translate(50,40)">
       <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
       <text x="22" y="29" fill="#ffffff" font-weight="700">🎓  Education</text>
-      <text x="290" y="29" fill="#cbd5e1">Computer Science, 6th Semester</text>
+      <text x="290" y="29" fill="#cbd5e1">Teknik Informatika, STT Terpadu Nurul Fikri</text>
     </g>
     <g transform="translate(50,94)">
       <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
       <text x="22" y="29" fill="#ffffff" font-weight="700">💼  Working at</text>
-      <text x="290" y="29" fill="#cbd5e1">PT WebGIS (Web Development Intern)</text>
+      <text x="290" y="29" fill="#cbd5e1">PT WebGIS Indonesia &amp; SIT Tunas Bangsa (Intern)</text>
     </g>
     <g transform="translate(50,148)">
       <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
       <text x="22" y="29" fill="#ffffff" font-weight="700">🔭  Building</text>
-      <text x="290" y="29" fill="#cbd5e1">Mentu — NestJS + Next.js, JWT Auth</text>
+      <text x="290" y="29" fill="#cbd5e1">PPDB System — NestJS + Next.js, Midtrans, Resend</text>
     </g>
     <g transform="translate(50,202)">
       <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>

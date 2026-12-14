@@ -16,9 +16,12 @@
 
 <img align="left" width="200" src="https://i.pinimg.com/736x/be/a4/7b/bea47bd0cddf22eab5d1db666dbb4063.jpg" alt="avatar"/>
 
-I'm a 6th-semester Computer Science student based in Indonesia, currently interning at **PT WebGIS** where I build and maintain features on a production CMS dashboard — everything from drag-and-drop content management to role-based access control.
+I'm an Informatics Engineering (Teknik Informatika) student at **STT Terpadu Nurul Fikri**, Indonesia.
 
-Outside of my internship, I'm building **Mentu**, a full-stack app where I'm currently deep in authentication patterns — JWT access/refresh tokens, secure login flows, and clean API integration between a NestJS backend and Next.js frontend.
+Right now I'm interning in two places:
+
+- **PT WebGIS Indonesia**: Frontend Developer intern, building and maintaining a production CMS dashboard (AdonisJS + Next.js) with drag-and-drop content management, role-based access control and multilingual content.
+- **SIT Tunas Bangsa**: building the school's online admissions system (PPDB) end to end, with a NestJS + Prisma backend, a Next.js frontend, Midtrans payments and email notifications. It's live at [ppdb.sit-tunasbangsa.sch.id](https://ppdb.sit-tunasbangsa.sch.id/).
 
 I like solving problems with **targeted fixes rather than full rewrites**, and I'm slowly expanding into workflow automation (n8n) and web security testing (OWASP ZAP).
 
