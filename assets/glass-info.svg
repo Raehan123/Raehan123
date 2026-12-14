@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#blur)">
+    <circle cx="120" cy="250" r="100" fill="#6366f1" opacity="0.6"/>
+    <circle cx="880" cy="80" r="110" fill="#14b8a6" opacity="0.6"/>
+  </g>
+
+  <rect x="20" y="15" width="960" height="300" rx="26" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <g font-size="19">
+    <!-- row template: pill + label + value -->
+    <g transform="translate(50,40)">
+      <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="22" y="29" fill="#ffffff" font-weight="700">🎓  Education</text>
+      <text x="290" y="29" fill="#cbd5e1">Computer Science, 6th Semester</text>
+    </g>
+    <g transform="translate(50,94)">
+      <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="22" y="29" fill="#ffffff" font-weight="700">💼  Working at</text>
+      <text x="290" y="29" fill="#cbd5e1">PT WebGIS (Web Development Intern)</text>
+    </g>
+    <g transform="translate(50,148)">
+      <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="22" y="29" fill="#ffffff" font-weight="700">🔭  Building</text>
+      <text x="290" y="29" fill="#cbd5e1">Mentu — NestJS + Next.js, JWT Auth</text>
+    </g>
+    <g transform="translate(50,202)">
+      <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="22" y="29" fill="#ffffff" font-weight="700">🌱  Exploring</text>
+      <text x="290" y="29" fill="#cbd5e1">n8n Automation, OWASP ZAP Security Testing</text>
+    </g>
+    <g transform="translate(50,256)">
+      <rect width="900" height="44" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="22" y="29" fill="#ffffff" font-weight="700">📫  Open to</text>
+      <text x="290" y="29" fill="#cbd5e1">Full-stack, backend architecture &amp; automation collaborations</text>
+    </g>
+  </g>
+</svg>

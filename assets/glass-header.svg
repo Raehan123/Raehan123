@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+
+  <!-- colour blobs that sit "behind" the glass -->
+  <g filter="url(#blur)">
+    <circle cx="200" cy="90" r="95" fill="#14b8a6" opacity="0.75">
+      <animate attributeName="cx" values="200;260;200" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="170" r="105" fill="#6366f1" opacity="0.7">
+      <animate attributeName="cx" values="790;720;790" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="60" r="70" fill="#0ea5e9" opacity="0.55">
+      <animate attributeName="cy" values="60;110;60" dur="8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- frosted panel -->
+  <rect x="40" y="30" width="920" height="200" rx="28" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="70" y="31" width="860" height="1" fill="#ffffff" opacity="0.6"/>
+
+  <text x="500" y="128" text-anchor="middle" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif"
+        font-size="58" font-weight="800" fill="url(#txt)">Hi, I'm Reyy</text>
+  <text x="500" y="172" text-anchor="middle" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="600" fill="#e2e8f0" fill-opacity="0.85" letter-spacing="1">Full-Stack Web Developer  •  CS Student</text>
+</svg>

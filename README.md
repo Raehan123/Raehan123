@@ -1,25 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:14B8A6&height=200&section=header&text=Hi,%20I'm%20Reyy&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20CS%20Student&descAlignY=58&descSize=18" width="100%"/>
+<img src="./assets/glass-header.svg" width="100%" alt="Hi, I'm Reyy"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1200&color=0E7490&center=true&vCenter=true&width=650&lines=Building+scalable+full-stack+platforms;Next.js+%2B+NestJS+%2B+PostgreSQL+%2B+Docker;Currently+crafting+%22Mentu%22+%E2%80%94+JWT+Auth+in+progress;Always+learning%2C+always+shipping" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1200&color=5EEAD4&center=true&vCenter=true&width=650&lines=Building+scalable+full-stack+platforms;Next.js+%2B+NestJS+%2B+PostgreSQL+%2B+Docker;Currently+crafting+%22Mentu%22+%E2%80%94+JWT+Auth+in+progress;Always+learning%2C+always+shipping" alt="Typing SVG" />
 
 <br/>
 
 <a href="https://www.instagram.com/rryyhhnnn_"><img src="https://img.shields.io/badge/Instagram-0E7490?style=flat-square&logo=instagram&logoColor=white"/></a>
-<a href="www.linkedin.com/in/raehan-nur"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/raehan-nur"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=flat-square&logo=linkedin&logoColor=white"/></a>
 </div>
 
 <br/>
 
 ## About Me
 
-<table>
-<tr>
-<td width="220" valign="top">
-<img src="https://i.pinimg.com/736x/be/a4/7b/bea47bd0cddf22eab5d1db666dbb4063.jpg" width="200" style="border-radius:12px;"/>
-</td>
-<td valign="top">
+<img align="left" width="200" src="https://i.pinimg.com/736x/be/a4/7b/bea47bd0cddf22eab5d1db666dbb4063.jpg" alt="avatar"/>
 
 I'm a 6th-semester Computer Science student based in Indonesia, currently interning at **PT WebGIS** where I build and maintain features on a production CMS dashboard — everything from drag-and-drop content management to role-based access control.
 
@@ -29,17 +24,12 @@ I like solving problems with **targeted fixes rather than full rewrites**, and I
 
 > *"Calmness is the key to victory."*
 
-</td>
-</tr>
-</table>
+<br clear="left"/>
+<br/>
 
-| | |
-|---|---|
-| 🎓 **Education** | Computer Science, 6th Semester |
-| 💼 **Currently working at** | PT WebGIS (Web Development Intern) |
-| 🔭 **Currently building** | Mentu — NestJS + Next.js, JWT Auth |
-| 🌱 **Currently exploring** | n8n Automation, OWASP ZAP Security Testing |
-| 📫 **Open to** | Full-stack, backend architecture & automation collaborations |
+<div align="center">
+<img src="./assets/glass-info.svg" width="100%" alt="Education · Working at · Building · Exploring · Open to"/>
+</div>
 
 ---
 
@@ -79,12 +69,12 @@ I like solving problems with **targeted fixes rather than full rewrites**, and I
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raehan123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0E7490&icon_color=14B8A6&text_color=c9d1d9"/>
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raehan123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0E7490&text_color=c9d1d9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raehan123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=0E7490&icon_color=14B8A6&text_color=c9d1d9"/>
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raehan123&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=0E7490&text_color=c9d1d9"/>
 
-<img width="91%" src="https://github-readme-streak-stats.herokuapp.com?user=Raehan123&theme=tokyonight&hide_border=true&background=0D1117&ring=0E7490&fire=14B8A6"/>
+<img width="91%" src="https://github-readme-streak-stats.herokuapp.com?user=Raehan123&theme=tokyonight&hide_border=true&background=00000000&ring=0E7490&fire=14B8A6"/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raehan123&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=0E7490&line=14B8A6"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raehan123&theme=tokyo-night&hide_border=true&bg_color=00000000&color=0E7490&line=14B8A6"/>
 
 </div>
 
